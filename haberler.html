@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karadeniz Teknik Üniversitesi Haberler, Duyurular ve Etkinlikler">
+  <title>Haberler & Duyurular | Karadeniz Teknik Üniversitesi</title>
+  <link rel="icon" type="image/png" href="img/logo-karadeniz-teknik-universitesi.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo-karadeniz-teknik-universitesi.png" alt="KTÜ Logosu" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-title">KARADENİZ TEKNİK ÜNİVERSİTESİ</span>
+          <span class="logo-sub">Trabzon • 1955</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="nav-menu">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link">Ana Sayfa</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="tarihce.html" class="nav-link">
+            Kurumsal <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="tarihce.html" class="dropdown-link">Tarihçe</a>
+            <a href="tarihce.html#misyon-vizyon" class="dropdown-link">Misyon ve Vizyon</a>
+            <a href="index.html#fakulteler" class="dropdown-link">Fakültelerimiz</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="haberler.html" class="nav-link active">Haberler & Duyurular</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="iletisim.html" class="nav-link">İletişim</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sayfa Başlığı -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Haberler ve Duyurular</h1>
+      <p>Üniversitemizden Güncel Gelişmeler, Akademik Duyurular ve Etkinlikler</p>
+      <div class="breadcrumb">
+        <a href="index.html">Ana Sayfa</a> &gt; <span>Haberler & Duyurular</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Filtreleme ve Arama Çubuğu -->
+      <div class="filter-bar">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">Tümü</button>
+          <button class="filter-btn" data-filter="arastirma">Araştırma</button>
+          <button class="filter-btn" data-filter="akademik">Akademik</button>
+          <button class="filter-btn" data-filter="duyuru">Duyurular</button>
+          <button class="filter-btn" data-filter="etkinlik">Etkinlikler</button>
+        </div>
+
+        <input type="text" class="search-input" placeholder="Haberlerde ara...">
+      </div>
+
+      <!-- Haber Kartları Listesi -->
+      <div class="cards-grid">
+        <article class="card" data-category="arastirma">
+          <div class="card-img-box">
+            <span class="card-badge">Araştırma</span>
+            <i class="fas fa-microscope"></i>
+            <span>TÜBİTAK Projeleri</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date"><i class="far fa-calendar"></i> 14 Kasım 2026</div>
+            <h3>KTÜ, TÜBİTAK 1001 Projelerinde İlk 3'e Girdi</h3>
+            <p>Üniversitemiz akademisyenleri tarafından hazırlanan 18 yeni araştırma projesi TÜBİTAK desteği almaya hak kazandı.</p>
+            <a href="#" class="card-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="card" data-category="akademik">
+          <div class="card-img-box">
+            <span class="card-badge">Akademik</span>
+            <i class="fas fa-robot"></i>
+            <span>Yapay Zekâ</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date"><i class="far fa-calendar"></i> 11 Kasım 2026</div>
+            <h3>Yeni Yapay Zekâ Laboratuvarı Hizmete Açıldı</h3>
+            <p>Kanuni Kampüsü Bilgisayar Mühendisliği bünyesinde öğrencilerimizin kullanımına sunulan yeni laboratuvar açıldı.</p>
+            <a href="#" class="card-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="card" data-category="duyuru">
+          <div class="card-img-box">
+            <span class="card-badge">Duyuru</span>
+            <i class="fas fa-bullhorn"></i>
+            <span>Öğrenci Duyurusu</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date"><i class="far fa-calendar"></i> 08 Kasım 2026</div>
+            <h3>Erasmus+ Değişim Programı Başvuruları</h3>
+            <p>2026-2027 eğitim yılı kapsamında yurt dışı öğrenci değişim programı başvuruları başlamıştır.</p>
+            <a href="#" class="card-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="card" data-category="etkinlik">
+          <div class="card-img-box">
+            <span class="card-badge">Etkinlik</span>
+            <i class="fas fa-water"></i>
+            <span>Deniz Bilimleri</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date"><i class="far fa-calendar"></i> 06 Kasım 2026</div>
+            <h3>Karadeniz Çevre ve Deniz Bilimleri Sempozyumu</h3>
+            <p>Farklı ülkelerden bilim insanlarının katılacağı uluslararası sempozyum Trabzon'da düzenlenecek.</p>
+            <a href="#" class="card-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="card" data-category="akademik">
+          <div class="card-img-box">
+            <span class="card-badge">Akademik</span>
+            <i class="fas fa-trophy"></i>
+            <span>Öğrenci Başarısı</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date"><i class="far fa-calendar"></i> 04 Kasım 2026</div>
+            <h3>Teknofest 2026'da KTÜ Takımlarından 3 Birincilik</h3>
+            <p>İnsansız Su Altı Sistemleri ve Savaşan İHA kategorilerinde yarışan öğrenci takımlarımız Türkiye birincisi oldu.</p>
+            <a href="#" class="card-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="card" data-category="duyuru">
+          <div class="card-img-box">
+            <span class="card-badge">Duyuru</span>
+            <i class="fas fa-book"></i>
+            <span>Merkez Kütüphane</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date"><i class="far fa-calendar"></i> 01 Kasım 2026</div>
+            <h3>Kütüphane Vize Haftası 7/24 Açık Olacaktır</h3>
+            <p>Sınav döneminde öğrencilerimizin rahat çalışabilmesi için Merkez Kütüphane kesintisiz hizmet verecektir.</p>
+            <a href="#" class="card-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="img/unnamed.png" alt="KTÜ Logosu">
+            <span>Karadeniz Teknik Üniversitesi</span>
+          </div>
+          <p>
+            1955'ten günümüze bilimin ve teknolojinin Karadeniz'deki öncüsü.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="tarihce.html">Kurumsal & Tarihçe</a></li>
+            <li><a href="haberler.html">Haberler & Duyurular</a></li>
+            <li><a href="iletisim.html">İletişim & Ulaşım</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim Bilgileri</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> Kanuni Kampüsü, 61080 Ortahisar / Trabzon</li>
+            <li><i class="fas fa-phone"></i> +90 (462) 377 30 00</li>
+            <li><i class="fas fa-envelope"></i> iletisim@ktu.edu.tr</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 Karadeniz Teknik Üniversitesi - Web Tasarımı Dersi Projesi
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
